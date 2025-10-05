@@ -1,0 +1,146 @@
+.poster{
+    height: 400px;
+}
+
+/* Reviews Section */
+.reviews{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 20px;
+}
+.review{
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.review.reverse{
+    flex-direction: row-reverse;
+}
+
+.reviews h1{
+    text-align: center;
+    font-size: 2.1em;
+}
+
+
+
+/* About Section */
+.about {
+    padding: 60px 20px;
+    background-color: #111;
+    color: white;
+}
+
+.about-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.about-heading h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.about-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap; /* makes it responsive */
+}
+
+.about-text {
+    flex: 1;
+    min-width: 250px;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.about-image {
+    flex: 1;
+    min-width: 250px;
+    display: flex;
+    justify-content: center;
+}
+
+.about-image img {
+    max-width: 90%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+
+
+/* Contact Section */
+.contact{
+    margin-top: 120px; 
+}
+
+.contact-heading{
+    text-align: center;
+}
+
+.contact-form {
+    display: flex;
+    justify-content: center; 
+    align-items: center;      
+}
+
+.contact-form form {
+    width: 100%;
+    max-width: 500px;   
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    display: block;
+    width: 100%;           
+    /* max-width: 400px; */
+    max-width: 500px;
+    padding: 12px;
+    margin-bottom: 20px;
+    background: transparent;
+    border: 0.5px solid white;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+}
+
+.contact-form textarea {
+    height: 220px;  
+    resize: vertical;      
+}
+
+.contact-form input[type="submit"] {
+    width: auto;
+    background: white;
+    color: black;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.contact-form input[type="submit"]:hover {
+    background: #ffcc00;
+    color: black;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border: 1px solid gold;
+  background: rgba(255,255,255,0.05);
+}

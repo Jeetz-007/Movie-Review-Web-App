@@ -1,0 +1,15 @@
+@media (max-width: 768px) {
+  .review {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .review.reverse {
+    flex-direction: column; /* also stacks on mobile */
+  }
+
+  .review-image img {
+    width: 100%;  /* make image fit screen width */
+    max-width: 300px;
+  }
+}
