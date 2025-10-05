@@ -38,4 +38,17 @@ input:-moz-autofill {
     -moz-text-fill-color: white;
 }
 
+/* Animations */
 
+/* Initially hide the review */
+.review {
+  opacity: 0;             /* hidden */
+  transform: translateY(20px); /* slightly below */
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/* Class to trigger the animation */
+.review.show {
+  opacity: 1;             /* visible */
+  transform: translateY(0); /* move to final position */
+}

@@ -3,27 +3,123 @@
 }
 
 /* Reviews Section */
-.reviews{
-    display: flex;
-    flex-direction: column;
-    gap: 40px;
-    padding: 20px;
-}
-.review{
-    text-align: center;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
+.reviews {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  padding: 40px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
 }
 
-.review.reverse{
-    flex-direction: row-reverse;
+.reviews h1 {
+  text-align: center;
+  font-size: 2.1em;
+  margin-bottom: 20px;
 }
 
-.reviews h1{
-    text-align: center;
-    font-size: 2.1em;
+.review {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #111;
+  color: #eee;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.6s ease;
+}
+
+.review.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.review.reverse {
+  flex-direction: row-reverse;
+}
+
+.review-text {
+  flex: 1;
+  text-align: left;
+  line-height: 1.6;
+}
+
+.review-text h2 {
+  margin-bottom: 10px;
+  color: #ffcc00;
+}
+
+.review-text p {
+  margin-bottom: 10px;
+}
+
+.review-image {
+  flex-shrink: 0;
+}
+
+.review-image img {
+  width: 250px;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* Smooth toggle animation */
+.full-review,
+.short-review {
+  overflow: hidden;
+  transition: max-height 0.4s ease, opacity 0.4s ease;
+}
+
+.full-review {
+  max-height: 0;
+  opacity: 0;
+}
+
+.full-review.show {
+  max-height: 500px; /* adjust if text is long */
+  opacity: 1;
+}
+
+.short-review.hide {
+  max-height: 0;
+  opacity: 0;
+}
+
+
+/* Button */
+.read-more-btn {
+  margin-top: 10px;
+  background-color: #ffcc00;
+  border: none;
+  color: #111;
+  padding: 6px 12px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.read-more-btn:hover {
+  background-color: #ffd633;
+}
+
+
+.read-more-btn {
+  background: #ffcc00;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.read-more-btn:hover {
+  background: #ffaa00;
 }
 
 
