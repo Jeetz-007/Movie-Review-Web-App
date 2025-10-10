@@ -1,4 +1,4 @@
-const API_KEY = process.env.API_KEY; // netlify injects this at build
+const API_KEY = import.meta.env.VITE_API_KEY; // netlify injects this at build
 const BASE_URL = 'https://api.themoviedb.org/3';
 const IMG_PATH = 'https://image.tmdb.org/t/p/w500';
 const FALLBACK_IMG = 'https://via.placeholder.com/500x750?text=No+Image';
