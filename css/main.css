@@ -1,15 +1,14 @@
-.poster{
-    height: 400px;
-}
-
-/* Reviews Section */
+/* =========================
+   REVIEWS SECTION
+========================= */
 .reviews {
   display: flex;
   flex-direction: column;
-  gap: 60px;
   padding: 40px 20px;
   max-width: 1100px;
   margin: 0 auto;
+  align-items: center;
+  gap: 30px;
 }
 
 .reviews h1 {
@@ -18,225 +17,227 @@
   margin-bottom: 20px;
 }
 
-.review {
+/* Search result wrapper */
+.search-result {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 40px;
-  padding: 20px;
-  border-radius: 12px;
-  background-color: #111;
-  color: #eee;
-  opacity: 0;
-  transform: translateY(40px);
-  transition: all 0.6s ease;
+  justify-content: center;
+  margin-top: 0;
 }
 
-.review.show {
-  opacity: 1;
-  transform: translateY(0);
+/* Review Card */
+.review-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  padding: 25px;
+  max-width: 900px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeIn 0.4s ease;
 }
 
-.review.reverse {
-  flex-direction: row-reverse;
+.review-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
 }
 
-.review-text {
-  flex: 1;
-  text-align: left;
-  line-height: 1.6;
-}
-
-.review-text h2 {
-  margin-bottom: 10px;
-  color: #ffcc00;
-}
-
-.review-text p {
-  margin-bottom: 10px;
-}
-
-.review-image {
-  flex-shrink: 0;
-}
-
-.review-image img {
+/* Movie poster */
+.movie-poster {
   width: 250px;
-  height: auto;
+  height: 380px;
   border-radius: 10px;
   object-fit: cover;
+  flex-shrink: 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
 }
 
-/* Smooth toggle animation */
+/* Review text */
+.review-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  color: white;
+  text-align: justify;
+}
+
+.review-content h2 {
+  font-size: 1.8em;
+  color: #ffcc00;
+  margin-bottom: 10px;
+}
+
 .full-review,
-.short-review {
-  overflow: hidden;
-  transition: max-height 0.4s ease, opacity 0.4s ease;
+.rating {
+  font-size: 1em;
+  line-height: 1.6;
+  color: white;
+  max-width: 600px;
+  animation: fadeIn 0.4s ease;
 }
 
-.full-review {
-  max-height: 0;
-  opacity: 0;
-}
-
-.full-review.show {
-  max-height: 500px; /* adjust if text is long */
-  opacity: 1;
-}
-
-.short-review.hide {
-  max-height: 0;
-  opacity: 0;
-}
-
-
-/* Button */
-.read-more-btn {
+/* Review results layout */
+#review-results {
   margin-top: 10px;
-  background-color: #ffcc00;
-  border: none;
-  color: #111;
-  padding: 6px 12px;
-  font-weight: bold;
-  border-radius: 5px;
-  cursor: pointer;
-  transition: background 0.3s ease;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
 }
 
-.read-more-btn:hover {
-  background-color: #ffd633;
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-
-.read-more-btn {
-  background: #ffcc00;
-  border: none;
-  padding: 5px 10px;
-  cursor: pointer;
-  border-radius: 5px;
-  font-weight: bold;
-  margin-top: 5px;
-}
-
-.read-more-btn:hover {
-  background: #ffaa00;
-}
-
-
-
-/* About Section */
+/* =========================
+   ABOUT SECTION
+========================= */
 .about {
-    padding: 60px 20px;
-    background-color: #111;
-    color: white;
+  padding: 60px 20px;
+  background-color: #111;
+  color: white;
+  margin-top: 80px;
+  border-radius: 15px;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
 }
 
 .about-heading {
-    text-align: center;
-    margin-bottom: 40px;
+  text-align: center;
+  margin-bottom: 40px;
 }
 
 .about-heading h1 {
-    font-size: 2.5rem;
-    font-weight: bold;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #ffcc00;
 }
 
 .about-content {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 40px;
-    flex-wrap: wrap; /* makes it responsive */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap; /* responsive */
 }
 
 .about-text {
-    flex: 1;
-    min-width: 250px;
-    font-size: 1.1rem;
-    line-height: 1.6;
+  flex: 1;
+  min-width: 250px;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  text-align: justify;
 }
 
 .about-image {
-    flex: 1;
-    min-width: 250px;
-    display: flex;
-    justify-content: center;
+  flex: 1;
+  min-width: 250px;
+  display: flex;
+  justify-content: center;
 }
 
 .about-image img {
-    max-width: 90%;
-    height: auto;
-    border-radius: 10px;
-    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+  max-width: 90%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
 }
 
-
-/* Contact Section */
-.contact{
-    margin-top: 120px; 
+/* =========================
+   CONTACT SECTION
+========================= */
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin-top: 80px;
+  padding: 60px 20px;
+  background: #111;
+  color: white;
+  box-sizing: border-box;
 }
 
-.contact-heading{
-    text-align: center;
+.contact-heading {
+  text-align: center;
+  margin-bottom: 40px;
 }
 
+.contact-heading h1 {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #ffcc00;
+}
+
+/* Contact Form */
 .contact-form {
-    display: flex;
-    justify-content: center; 
-    align-items: center;      
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
 }
 
 .contact-form form {
-    width: 100%;
-    max-width: 500px;   
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
 .contact-form label {
-    display: block;
-    margin-bottom: 6px;
-    font-weight: bold;
+  font-weight: bold;
 }
 
 .contact-form input,
 .contact-form textarea {
-    display: block;
-    width: 100%;           
-    /* max-width: 400px; */
-    max-width: 500px;
-    padding: 12px;
-    margin-bottom: 20px;
-    background: transparent;
-    border: 0.5px solid white;
-    border-radius: 6px;
-    color: white;
-    font-size: 16px;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid white;
+  border-radius: 6px;
+  background: transparent;
+  color: white;
+  font-size: 16px;
+  box-sizing: border-box;
 }
 
 .contact-form textarea {
-    height: 220px;  
-    resize: vertical;      
+  height: 220px;
+  resize: vertical;
 }
 
 .contact-form input[type="submit"] {
-    width: auto;
-    background: white;
-    color: black;
-    border: none;
-    border-radius: 10px;
-    padding: 10px 20px;
-    cursor: pointer;
-    font-weight: bold;
-    transition: 0.3s ease;
+  width: auto;
+  background: white;
+  color: black;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
 }
 
 .contact-form input[type="submit"]:hover {
-    background: #ffcc00;
-    color: black;
+  background: #ffcc00;
+  color: black;
 }
 
 .contact-form input:focus,
 .contact-form textarea:focus {
   outline: none;
   border: 1px solid gold;
-  background: rgba(255,255,255,0.05);
+  background: rgba(255, 255, 255, 0.05);
 }

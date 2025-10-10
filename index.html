@@ -4,11 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CineBuzz</title>
-    <link rel="stylesheet" href="css/style.css">   <!-- global styles / resets -->
+    <link rel="stylesheet" href="./css/style.css">   <!-- global styles / resets -->
     <link rel="stylesheet" href="./css/header.css">
-    <link rel="stylesheet" href="css/main.css">
-    <link rel="stylesheet" href="css/footer.css">
-    <link rel="stylesheet" href="css/mediaQuery.css">
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="stylesheet" href="./css/footer.css">
+    <link rel="stylesheet" href="./css/mediaQuery.css">
+    <link rel="stylesheet" href="./css/searchBar.css">
 </head>
 <body>
 
@@ -34,10 +35,28 @@
     <main>
         <section class="reviews" id="reviews">
             <h1>Latest Reviews</h1>
+
+            <!-- search Bar -->
+             <div class="form">
+                <form action="">
+                    <input type="search" name="search" id="search" placeholder="search for a movie..." autocomplete="off" required>
+                    <button id="searchBtn">Search</button>
+                </form>
+
+             </div>
+
+             <div id="review-results">
+
+             </div>
+
+             <div id="reviews-intro">
+
+             </div>
+
         </section>
 
         
-        
+        <!-- About Section -->
         <section class="about" id="about">
             <div class="about-heading">
                 <h1>About CineBuzz</h1>
@@ -59,13 +78,15 @@
         </section>
 
 
-
+        <!-- Contact Section -->
         <section class="contact" id="contact">
             <div class="contact-heading">
                 <h1>Contact Us</h1>
             </div>
             <div class="contact-form">
-                <form action="">
+                <form name="contact" class="form" method="POST" data-netlify="true">
+
+                    <input type="hidden" name="form-name" value="contact">
 
                     <label for="username">Name</label>
                     <input type="text" name="username" id="username" placeholder="Your Name" required>
