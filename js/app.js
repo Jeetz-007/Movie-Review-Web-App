@@ -1,6 +1,6 @@
-const API_KEY = import.meta.env.VITE_API_KEY;
-const BASE_URL = import.meta.env.VITE_BASE_URL;
-const IMG_PATH = import.meta.env.VITE_IMG_PATH;
+const API_KEY = '823a2eaa43dc0c3073b1831bfacb0533';
+const BASE_URL = 'https://api.themoviedb.org/3' ;
+const IMG_PATH = 'https://image.tmdb.org/t/p/w500';
 const FALLBACK_IMG = 'https://via.placeholder.com/500x750?text=No+Image';
 
 // DOM Elements
