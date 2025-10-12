@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Movie Details</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel="stylesheet" href="./css/movie.css"/>
+</head>
+<body>
+  <main class="container">
+    <button id="backBtn">← Back</button>
+
+    <section id="loading">Loading movie...</section>
+
+    <section id="movieDetails" style="display:none;">
+      <article class="review-card">
+        <div class="poster">
+          <img id="posterImg" src="" alt="poster" />
+        </div>
+        <div class="review-content">
+          <h2 id="title"></h2>
+          <p id="release" class="muted"></p>
+          <p id="overview"></p>
+
+          <!-- Review Section inside card -->
+          <section id="reviewSection">
+            <h2>Write a Review</h2>
+            <form id="reviewForm">
+              <input type="text" id="username" placeholder="Your Name" required />
+              <textarea id="reviewText" placeholder="Your review" required></textarea>
+              <button type="submit">Submit Review</button>
+            </form>
+          </section>
+        </div>
+      </article>
+    </section>
+
+    <section class="user-reviews">
+        <h2>User Reviews</h2>
+        <div id="reviewsList"></div>
+        <p id="noReviewsMsg" style="display:none; color:#555; font-style:italic;">Be the first to review this movie!</p>
+    </section>
+
+
+
+    <section id="error" style="display:none;color:crimson;"></section>
+  </main>
+
+  <script src="./js/review.js"></script>
+</body>
+</html>
+

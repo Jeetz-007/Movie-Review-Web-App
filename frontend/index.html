@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineBuzz</title>
+    <link rel="stylesheet" href="./css/style.css">   <!-- global styles / resets -->
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="stylesheet" href="./css/footer.css">
+    <link rel="stylesheet" href="./css/mediaQuery.css">
+    <link rel="stylesheet" href="./css/searchBar.css">
+</head>
+<body>
+
+    <!-- Header and Navigation Bar -->
+    <header id="home">
+        <div class="header-top">
+            <img src="./images/mylogo.png" alt="CineBuzz Logo" id="logo">
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#about">About us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="hero-text">
+            <h1>Welcome to CineBuzz</h1>
+            <p>Your trusted source for honest movie reviews & updates.</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="reviews" id="reviews">
+            <h1>Latest Reviews</h1>
+
+            <!-- search Bar -->
+             <div class="form">
+                <form action="">
+                    <input type="search" name="search" id="search" placeholder="search for a movie..." autocomplete="off" required>
+                    <button id="searchBtn">Search</button>
+                </form>
+
+             </div>
+
+             <div id="review-results">
+
+             </div>
+
+             <div id="reviews-intro">
+
+             </div>
+
+        </section>
+
+        
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="about-heading">
+                <h1>About CineBuzz</h1>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        CineBuzz is your go-to platform for honest and insightful movie reviews. 
+                        We cover the latest releases, classic hits, and everything in between. 
+                        Our team of passionate film enthusiasts ensures you get the best recommendations, 
+                        detailed analyses, and behind-the-scenes stories. <br><br>
+                        Whether you are a casual viewer or a die-hard cinephile, CineBuzz has something for everyone!
+                    </p>
+                </div>
+                <div class="about-image">
+                    <img src="./images/aboutUs logo.png" alt="About CineBuzz">
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="contact-heading">
+                <h1>Contact Us</h1>
+            </div>
+            <div class="contact-form">
+                <form name="contact" class="form" method="POST" data-netlify="true">
+
+                    <input type="hidden" name="form-name" value="contact">
+
+                    <label for="username">Name</label>
+                    <input type="text" name="username" id="username" placeholder="Your Name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="email" placeholder="Your Email" required>
+
+                    <label for="message">Type your Message</label>
+                    <textarea name="message" id="area" placeholder="Type Here..."></textarea>
+                    
+                    
+                     <input type="submit" value="Submit">
+                </form>
+            </div>
+        </section>
+
+
+
+        <footer>
+            <div class="footer-content">
+                <p>&copy; 2025 CineBuzz. All Rights Reserved.</p>
+                    <nav class="footer-nav">
+                        <ul>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">About</a></li>
+                         </ul>
+                    </nav>
+            </div>
+        </footer>
+
+
+    </main>
+
+
+
+    <script src="./js/app.js" type="module">
+
+    </script>
+</body>
+</html>

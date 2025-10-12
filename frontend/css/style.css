@@ -1,0 +1,59 @@
+*{
+    color: white;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Chrome, Edge, Safari */
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus, 
+input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0px 1000px black inset;
+    -webkit-text-fill-color: white;               
+    transition: background-color 5000s ease-in-out 0s; /* prevents flash */
+}
+
+/* Firefox */
+input:-moz-autofill {
+    box-shadow: 0 0 0px 1000px black inset;
+    -moz-text-fill-color: white;
+}
+
+/* Animations */
+
+/* Initially hide the review */
+.review {
+  opacity: 0;             /* hidden */
+  transform: translateY(20px); /* slightly below */
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/* Class to trigger the animation */
+.review.show {
+  opacity: 1;             /* visible */
+  transform: translateY(0); /* move to final position */
+}
+
+a{
+  text-decoration: none;
+
+}
