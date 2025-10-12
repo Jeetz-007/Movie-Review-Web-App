@@ -1,3 +1,5 @@
+// Connecting frontend to live backend
+const BACKEND_URL = "https://movie-review-web-app.onrender.com";
 const TMDB_API_KEY = "823a2eaa43dc0c3073b1831bfacb0533";
 const IMAGE_BASE = "https://image.tmdb.org/t/p/w500";
 
@@ -87,7 +89,7 @@ async function fetchMovieDetails(id) {
 /* ========= FETCH EXISTING REVIEWS ========= */
 async function fetchReviews() {
   try {
-    const res = await fetch(`http://localhost:3000/api/reviews/${movieId}`);
+    const res = await fetch(`${BACKEND_URL}/api/reviews/${movieId}`);
     if (!res.ok) throw new Error("Failed to load reviews");
 
     const reviews = await res.json();
@@ -146,7 +148,7 @@ reviewForm.addEventListener("submit", async (e) => {
   };
 
   try {
-    const res = await fetch("http://localhost:3000/api/reviews", {
+    const res = await fetch(`${BACKEND_URL}/api/reviews`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(newReview),
