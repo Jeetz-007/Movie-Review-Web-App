@@ -37,7 +37,7 @@ Built with **HTML, CSS, JavaScript, Express.js, and MongoDB Atlas**.
 
 ## 🧩 Project Structure
 movie-review-app/ -> backend/ (# Node.js + Express + MongoDB)
-                        -  db.js
+-  db.js
                         ─ package.json
                         ─ .env
                   -> frontend/ (# HTML, CSS, JS (client-side))
